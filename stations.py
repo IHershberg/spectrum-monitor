@@ -1,4 +1,4 @@
-frequencies = [88.5, 101.5, 162.4, 433.9]
+frequencies = [88.5, 101.5, 162.4, 212.3, 433.9]
 
 for freq in frequencies:
     if freq >= 88 and freq <= 108:
